@@ -1,0 +1,66 @@
+pole: cực
+coast: bờ biển
+expedition: thám hiểm
+fellow: bạn đồng hành
+triumph: chiến thắng
+sail: đi thuyền
+sight: cảnh đẹp, mục tiêu
+claim: tuyên bố
+hastily: vội vã
+alter: thay đổi
+worth: đáng kể
+British: người Anh
+fossil: hoá thạch
+meteorological: khí tượng học
+measurement: phép đo
+struggle: gắng sức, đấu tranh
+rescue: giải cứu
+backing: sự ủng hộ
+acquire: có được
+confident: tự tin
+outline: phác thảo
+proceed: tiếp tục
+reporter: phóng viên
+astonished: kinh ngạc
+reinforce: gia cố
+feeble: yếu
+force: vượt qua, tiến tới
+doubt: nghi ngờ
+courage: lòng can đảm
+reckoned: cho rằng, dự đoán
+ill-prepared: không được chuẩn bị trước
+sledge: xe trượt tuyết
+determination: sự quyết tâm
+daring: sự táo bạo
+land: đổ bộ, đậu
+threaten: đe doạ
+trap: bẫy, giam giữ
+remarkable: đáng chú ý
+seamanship: nghề hàng hải
+steer: lái
+out of the question: điều không thể
+stick: dính, gắn bó
+pull: sức hút, sự lôi kéo
+eventually: sau cùng
+head: đi, dẫn đầu
+thrill: sự hồi hộp
+provision: nguồn cung cấp
+set off: khởi hành
+blizzard: bão tuyết
+frostbite: tê cóng
+estimate: ước tính
+hoist: kéo lên
+greet: chào đón
+intention: ý định, mục đích
+impress: ấn tượng
+bravery: lòng dũng cảm
+demonstrate: chứng minh
+crew: phi hành đoàn
+refuse: từ chối
+realise: nhận ra
+compete: cạnh tranh
+criticism: sự chỉ trích
+reject: bác bỏ
+incredible: đáng kinh ngạc
+obvious: rõ ràng
+spare: dành thời gian

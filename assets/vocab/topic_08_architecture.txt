@@ -1,0 +1,44 @@
+thread: bắt đinh, xỏ kim
+pre-installed: lắp đặt sẵn
+bolt: bu lông
+stack: chồng lên
+crane: cần cẩu
+wire: dây điện
+diagonal: đường chéo
+brace: niềng, làm vững chắc
+insulate: cách nhiệt
+attribute: cho là
+outsider: người ngoài cuộc
+pressurized: áp suất
+boiler: nồi hơi
+maker: nhà sản xuất
+senior: người làm lâu
+fortune: vận may
+nation: quốc gia
+shortage: thiếu
+overheads: chi phí chung
+bargain: món hời
+course: khoá học, hướng đi
+province: tỉnh
+collapse: sự sụp đổ
+convince: thuyết phục
+persuade: thuyết phục
+withstand: chịu đựng
+frustrate: làm nản lòng, làm bực bội
+specialist: chuyên gia
+bearing: mang, chịu
+concrete: bê tông
+enable: cho phép
+steel: thép
+prefabricated: lắp sẵn, đúc sẵn
+elsewhere: nơi khác
+low-rise: nhà thấp tầng
+justify: biện minh
+produce: sản xuất, tạo ra
+onsite: tại chỗ
+rail: đường ray
+base: cơ sở, phần đế
+injury: chấn thương
+shaft: trục
+manufacturer: nhà sản xuất
+chaotic: hỗn loạn

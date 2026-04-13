@@ -1,0 +1,51 @@
+activate: kích hoạt
+alarm: chuông báo động
+alert: cảnh báo, báo động
+bathtub: bồn tắm
+container: vật chứa, hộp chứa
+detect: phát hiện, dò tìm
+determine: xác định, quyết định
+dial: quay số điện thoại
+elevator: thang máy
+emergency: tình trạng khẩn cấp
+engage: thu hút, kích hoạt
+evacuation: sự sơ tán
+fumes: khói, hơi độc
+location: vị trí, địa điểm
+notify: thông báo
+personnel: nhân sự
+procedure: thủ tục, quy trình
+proceed: tiến hành, tiếp tục
+staff: nhân viên
+towel: khăn lau, khăn tắm
+vent: lỗ thông hơi
+access: lối vào, quyền truy cập
+adjacent: liền kề, kế bên
+amenity: tiện nghi
+article: vật phẩm, món đồ
+assume: cho rằng, giả định
+automatically: một cách tự động
+available: có sẵn
+beverage: đồ uống
+coin-operated: hoạt động bằng tiền xu
+complimentary: miễn phí
+destination: điểm đến
+essential: thiết yếu
+extension: sự mở rộng, số máy lẻ
+feature: có chứa, làm nổi bật
+install: lắp đặt, cài đặt
+latch: chốt cửa, then cửa
+laundromat: tiệm giặt sấy tự động
+laundry: quần áo cần giặt
+lobby: sảnh chờ
+lounge: phòng chờ
+park: đỗ xe
+prevailing: thịnh hành, phổ biến nhất
+retrieve: lấy lại, tìm lại được
+superb: tuyệt vời, xuất sắc
+toiletries: đồ dùng vệ sinh cá nhân
+unique: độc đáo, duy nhất
+utilise: sử dụng, tận dụng
+valet: nhân viên đỗ xe hộ
+valuable: đồ vật có giá trị
+viewpoint: quan điểm, điểm nhìn

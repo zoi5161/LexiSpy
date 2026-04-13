@@ -1,0 +1,29 @@
+name: lexi_spy
+description: "LexiSpy - IELTS Vocabulary Learning App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  flutter_tts: ^4.2.0
+  fl_chart: ^0.70.2
+  provider: ^6.1.2
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/vocab/
